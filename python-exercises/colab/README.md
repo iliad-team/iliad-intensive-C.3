@@ -14,7 +14,7 @@ no repo, no `pip install`.
 
 ## How to use
 1. Open the notebook in Colab — either **File → Upload notebook**, or open it from
-   Google Drive / a GitHub link. (Colab runs Python 3.12, which these require.)
+   Google Drive / a GitHub link. (These require Python 3.12 or newer, which Colab has.)
 2. Run the **Setup** cells top to bottom. They write the helper modules into the
    session and import them.
 3. Work through each exercise: fill in the `# YOUR CODE HERE` cell, run it (it
