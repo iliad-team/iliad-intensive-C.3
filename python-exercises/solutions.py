@@ -54,7 +54,7 @@ class HMM:
     def conditional_next_token_probabilities(self, sequence: Sequence[int]) -> TokenDist:
         seq = list(sequence)
         p_seq = self.sequence_probability(seq)
-        if np.allclose(p_seq, 0.0):
+        if p_seq == 0.0:
             raise ValueError(f"sequence {tuple(sequence)} has zero probability; "
                              "next-token distribution is undefined.")
         n_obs = self.transition_tensor.shape[0]
@@ -92,7 +92,7 @@ class HMM:
     def belief_state(self, sequence: Sequence[int]) -> StateVector:
         vect = self._propagate(sequence)
         norm = np.sum(vect)
-        if np.allclose(norm, 0.0):
+        if norm == 0.0:
             raise ValueError(f"sequence {tuple(sequence)} has zero probability; belief state is undefined.")
         return vect / norm
 
