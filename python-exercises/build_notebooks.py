@@ -3,7 +3,7 @@
 Single source of truth: the per-method markdown comes from ``prose.json`` (authored
 separately); the code stubs and worked solutions are derived directly from
 ``solutions.py`` via ``inspect`` so they can never drift from the reference. Emits
-four notebooks (exercises + solutions, for Part 1 and Part 2) as raw .ipynb JSON.
+eight notebooks (exercises + solutions, for Part 1 and Part 2, local and Colab) as raw .ipynb JSON.
 
 Run with:  python build_notebooks.py
 """
