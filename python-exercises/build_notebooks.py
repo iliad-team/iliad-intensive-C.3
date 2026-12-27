@@ -172,7 +172,7 @@ PART1 = {
                "`plotting.py`): every reachable sequence's next-token "
                "distribution, plotted on the symbol simplex and colored by its coordinates. "
                "Hover a point to see the sequence that induces it. We show two 3-symbol "
-               "processes — **Mess3** (3 states; a fractal) and **arch** (4 states).",
+               "processes — **Mess3** (3 states; a small fractal at the center, zoom in to see it) and **arch** (4 states).",
     "methods": ["validate", "_propagate", "sequence_probability",
                 "conditional_next_token_probabilities", "all_next_token_probabilities"],
     "demo": ['''from itertools import product
