@@ -79,7 +79,7 @@ def plot_simplex_points(points, sequences=None, path=None, title=None,
     if n < 2:
         raise ValueError(f"need at least 2 simplex dimensions to plot, got {n}.")
     if title is None:
-        title = f"Simplex points ({n}-simplex)"
+        title = f"Simplex points ({n - 1}-simplex)"
 
     if sequences is not None:
         if len(sequences) != n_points:
