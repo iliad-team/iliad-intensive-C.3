@@ -36,5 +36,5 @@ python build_notebooks.py
 ```
 
 To emit an "Open in Colab" badge once the notebooks are hosted, set
-`COLAB_BADGE_REPO = "owner/repo/blob/branch/python-exercises/colab"` near
-the top of `build_notebooks.py` and regenerate.
+`COLAB_BADGE_REPO = "owner/repo/blob/branch/python-exercises/colab"` in
+`build_notebooks.py` and regenerate.

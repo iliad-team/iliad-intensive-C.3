@@ -40,7 +40,7 @@ import pathlib
 # Make the exercise modules (processes / solutions / tests / plotting) importable
 # regardless of the kernel's working directory (the exercises folder or the repo root).
 _here = pathlib.Path.cwd()
-for _cand in [_here, _here / "exercises"]:
+for _cand in [_here, _here / "python-exercises"]:
     if (_cand / "tests.py").exists():
         sys.path.insert(0, str(_cand))
         break
