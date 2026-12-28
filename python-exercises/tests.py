@@ -60,6 +60,8 @@ def test_validate(HMM):
         ("initial_vect that does not sum to 1", good_t, np.ones(3)),
         ("negative initial_vect", good_t, np.array([1.5, -0.5, 0.0])),
         ("negative transition_tensor entry", neg_t, good_i),
+        # rows sum to 1/2, 1 and 3/2
+        ("transition matrix whose columns, not rows, sum to 1", np.ones((2, 3, 3)) * [[1/12], [1/6], [1/4]], good_i),
     ]
     for desc, tensor, init in bad_cases:
         try:
