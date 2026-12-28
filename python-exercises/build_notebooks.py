@@ -3,7 +3,7 @@
 Single source of truth: the per-method markdown comes from ``prose.json`` (authored
 separately); the code stubs and worked solutions are derived directly from
 ``solutions.py`` via ``inspect`` so they can never drift from the reference. Emits
-four notebooks (exercises + solutions, for Part 1 and Part 2) as raw .ipynb JSON.
+eight notebooks (exercises + solutions, for Part 1 and Part 2, local and Colab) as raw .ipynb JSON.
 
 Run with:  python build_notebooks.py
 """
@@ -40,7 +40,7 @@ import pathlib
 # Make the exercise modules (processes / solutions / tests / plotting) importable
 # regardless of the kernel's working directory (the exercises folder or the repo root).
 _here = pathlib.Path.cwd()
-for _cand in [_here, _here / "exercises"]:
+for _cand in [_here, _here / "python-exercises"]:
     if (_cand / "tests.py").exists():
         sys.path.insert(0, str(_cand))
         break
@@ -172,7 +172,7 @@ PART1 = {
                "`plotting.py`): every reachable sequence's next-token "
                "distribution, plotted on the symbol simplex and colored by its coordinates. "
                "Hover a point to see the sequence that induces it. We show two 3-symbol "
-               "processes — **Mess3** (3 states; a fractal) and **arch** (4 states).",
+               "processes — **Mess3** (3 states; a small fractal at the center, zoom in to see it) and **arch** (4 states).",
     "methods": ["validate", "_propagate", "sequence_probability",
                 "conditional_next_token_probabilities", "all_next_token_probabilities"],
     "demo": ['''from itertools import product

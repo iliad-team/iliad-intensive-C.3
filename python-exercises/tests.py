@@ -54,7 +54,7 @@ def test_validate(HMM):
     # each malformed case must raise AssertionError
     good_t, good_i = processes.z1r(0.5), processes.uniform_initial(3)
     neg_t = good_t.copy()
-    neg_t[0, 2, 0] = -neg_t[0, 2, 0] - 0.1
+    neg_t[:, 2, 0] = [-0.1, 1.1]  # the row still sums to 1
     bad_cases = [
         ("non-row-stochastic transition matrix", good_t * 2.0, good_i),
         ("initial_vect that does not sum to 1", good_t, np.ones(3)),

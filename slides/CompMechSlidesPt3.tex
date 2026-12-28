@@ -417,7 +417,7 @@
   \]
 
   \vfill
-  Returning to the expression on slide 10,
+  Returning to the expression on slide 9,
   \[
     \hmmfactor{hmmFirst}{\Pr(X_{n+1}=a\mid X_{1:n}=x_{1:n})}
       =\sum_{i\in S}
@@ -442,7 +442,7 @@
 
   \note{The next-token probability vector records one probability for every
   token in the alphabet. Return explicitly to the law-of-total-probability
-  expression on slide 10, now replacing the posterior term with the belief
+  expression on slide 9, now replacing the posterior term with the belief
   state notation. For a fixed hidden state i, the sum over j is the
   probability of emitting token a next. The matrix A stores these
   probabilities, with one row per hidden state and one column per token.
@@ -581,7 +581,7 @@
 
   \vfill
   Beliefs are \textbf{minimal} precisely when distinct reachable beliefs have
-  distinct future distributions. Generalised HMMs characterise this condition.
+  distinct future distributions. Generalised HMMs give a sufficient condition for this.
   \vfill
 
   \note{This HMM generates independent fair coin flips. Its hidden state only
@@ -650,7 +650,7 @@
   the initial vector normalises the empty word, and nonnegativity of every
   word probability then gives a valid stochastic process.
 
-  The component list deliberately parallels the HMM definition on slide 6.
+  The component list deliberately parallels the HMM definition on slide 5.
   A GHMM replaces the finite hidden-state set by a real vector space of
   dimension d and adds the column vector phi used to evaluate word weights.
   An ordinary HMM is the special case in which the symbol-labelled matrices
@@ -773,7 +773,7 @@
   \vspace{2mm}
   \begin{itemize}
     \setlength{\itemsep}{2.5mm}
-    \item \textbf{Minimal sufficient statistics:} coarsest partition of the allowed sequences.
+    \item \textbf{Minimal sufficient statistics:} coarsest sufficient partition of allowed sequences.
     \item \textbf{Minimal-dimensional:} no equivalent GHMM has lower
       dimension.
   \end{itemize}

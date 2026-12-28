@@ -114,7 +114,8 @@
         \item Calculate $\Pr(X_{1:3}=011)$ and
           $\Pr(X_{1:3}=010)$ both by tracing paths through the diagram and by
           multiplying the appropriate symbol matrices. Explain how the second
-          calculation reflects the defining constraint of the Even Process.
+          calculation reflects the defining constraint of the Even Process:
+          every run of $1$s between successive $0$s has even length.
       \end{subparts}
 
     \item \textbf{Extension.} Let $\mathcal X$ be the observation alphabet of
@@ -522,7 +523,7 @@
             state and emitted symbol can leave several possible next hidden
             states. For the Simple Nonunifilar Source the reachable beliefs
             form a one-dimensional ladder, with each $1$-edge resetting to
-            $\eta_0$. For Mess3 every symbol remains possible and the three
+            $\eta^{(1)}$. For Mess3 every symbol remains possible and the three
             update maps generate a rapidly branching, self-similar geometry.
             Finally, finite words form a countable set, so their image under
             the belief map is countable. Taking the closure adds limiting
@@ -568,7 +569,8 @@
       $\mathcal B$.
 
     \item Compare your belief-state diagram with both the causal-state
-      automaton constructed in Part 2 and the three-state generative HMM from
+      automaton constructed in Exercise 3 of Part 2 (if you skipped it, see
+      its solution) and the three-state generative HMM from
       Exercise 1.
       \begin{subparts}
         \item Match each belief to the causal state with the same
